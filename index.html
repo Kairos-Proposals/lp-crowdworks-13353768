@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TORASO合同会社様へのご提案 | Kairos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#16213E;
+    --indigo:#3D5A99;
+    --amber:#F2A65A;
+    --green:#5FBF8B;
+    --bg:#EEF1F6;
+    --paper:#FFFFFF;
+    --text:#1B1F2A;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Zen Kaku Gothic New', sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.85;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,.mincho{
+    font-family:'Shippori Mincho B1', serif;
+  }
+  a{text-decoration:none;}
+  img{display:block;max-width:100%;}
+  .wrap{
+    max-width:1080px;
+    margin:0 auto;
+    padding:0 24px;
+  }
+
+  /* ===== HERO ===== */
+  .hero{
+    position:relative;
+    background:
+      radial-gradient(circle at 85% 15%, rgba(242,166,90,0.18), transparent 45%),
+      radial-gradient(circle at 10% 90%, rgba(95,191,139,0.14), transparent 40%),
+      linear-gradient(160deg, #101A34 0%, #16213E 55%, #223662 100%);
+    color:#F4F6FB;
+    padding:120px 24px 100px;
+    overflow:hidden;
+    min-height:92vh;
+    display:flex;
+    align-items:center;
+  }
+  .hero::before{
+    content:"伝";
+    position:absolute;
+    font-family:'Shippori Mincho B1', serif;
+    font-size:min(70vw, 620px);
+    font-weight:800;
+    color:rgba(255,255,255,0.035);
+    right:-8%;
+    top:-14%;
+    line-height:1;
+    pointer-events:none;
+    user-select:none;
+  }
+  .hero::after{
+    content:"";
+    position:absolute;
+    width:180%;
+    height:2px;
+    background:linear-gradient(90deg, transparent, rgba(242,166,90,0.6), transparent);
+    top:38%;
+    left:-40%;
+    transform:rotate(-9deg);
+  }
+  .hero-inner{position:relative; z-index:2; width:100%;}
+  .badge{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-size:12.5px;
+    letter-spacing:0.16em;
+    padding:8px 18px;
+    border:1px solid rgba(242,166,90,0.55);
+    border-radius:999px;
+    color:var(--amber);
+    margin-bottom:34px;
+    font-weight:500;
+  }
+  .badge::before{
+    content:"";
+    width:6px;height:6px;border-radius:50%;
+    background:var(--amber);
+    display:inline-block;
+  }
+  .hero h1{
+    font-size:clamp(30px, 5.4vw, 58px);
+    font-weight:800;
+    line-height:1.55;
+    max-width:920px;
+    letter-spacing:0.02em;
+  }
+  .hero h1 .accent{
+    background:linear-gradient(90deg, var(--amber), #ffd8a8);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+  }
+  .hero p.lead{
+    margin-top:28px;
+    font-size:clamp(14px, 1.9vw, 17px);
+    color:#C9D2E8;
+    max-width:640px;
+    font-weight:400;
+  }
+  .hero .from{
+    margin-top:52px;
+    display:flex;
+    align-items:center;
+    gap:18px;
+    flex-wrap:wrap;
+  }
+  .kairos-mark{
+    width:54px;height:54px;
+    border-radius:14px;
+    background:linear-gradient(135deg, var(--indigo), var(--amber));
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Shippori Mincho B1', serif;
+    font-weight:800;
+    font-size:22px;
+    color:#fff;
+    flex-shrink:0;
+  }
+  .from-text{font-size:13.5px; color:#9FAFD1; letter-spacing:0.06em;}
+  .from-text strong{color:#fff; font-size:15px; display:block; font-weight:700;}
+
+  /* ===== SECTION COMMON ===== */
+  section{padding:100px 0;}
+  .section-tag{
+    font-size:12.5px;
+    letter-spacing:0.22em;
+    color:var(--indigo);
+    font-weight:700;
+    margin-bottom:16px;
+    display:block;
+  }
+  .section-title{
+    font-size:clamp(24px, 3.4vw, 36px);
+    font-weight:700;
+    color:var(--navy);
+    line-height:1.6;
+    margin-bottom:20px;
+  }
+  .section-sub{
+    color:#4B5568;
+    max-width:680px;
+    font-size:15.5px;
+  }
+
+  /* ===== UNDERSTANDING ===== */
+  .understand{
+    background:var(--paper);
+    position:relative;
+  }
+  .understand-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:start;
+    margin-top:56px;
+  }
+  .quote-block{
+    background:linear-gradient(160deg, #16213E, #223662);
+    color:#EAEFFA;
+    border-radius:18px;
+    padding:44px 38px;
+    position:relative;
+  }
+  .quote-block::before{
+    content:"“";
+    font-family:'Shippori Mincho B1', serif;
+    font-size:90px;
+    position:absolute;
+    top:-10px;
+    left:24px;
+    color:rgba(242,166,90,0.4);
+    line-height:1;
+  }
+  .quote-block p{
+    position:relative;
+    font-size:16px;
+    font-weight:500;
+    line-height:2;
+    z-index:1;
+  }
+  .quote-block .who{
+    margin-top:24px;
+    font-size:12.5px;
+    color:var(--amber);
+    letter-spacing:0.08em;
+  }
+  .point-list{display:flex; flex-direction:column; gap:22px;}
+  .point-item{
+    display:flex;
+    gap:16px;
+    align-items:flex-start;
+    padding:20px 22px;
+    background:var(--bg);
+    border-radius:12px;
+    border-left:4px solid var(--amber);
+  }
+  .point-num{
+    font-family:'Shippori Mincho B1', serif;
+    font-weight:800;
+    font-size:20px;
+    color:var(--indigo);
+    flex-shrink:0;
+    width:32px;
+  }
+  .point-item p{font-size:14.5px; color:#334;}
+  .point-item strong{display:block; color:var(--navy); font-size:15.5px; margin-bottom:4px;}
+
+  /* ===== VALUE ===== */
+  .value{
+    background:linear-gradient(180deg, var(--bg), #E4E9F3);
+  }
+  .value-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:26px;
+    margin-top:56px;
+  }
+  .value-card{
+    background:var(--paper);
+    border-radius:16px;
+    padding:36px 28px;
+    box-shadow:0 12px 28px -18px rgba(22,33,62,0.35);
+    transition:transform .25s ease;
+    position:relative;
+    overflow:hidden;
+  }
+  .value-card:hover{transform:translateY(-6px);}
+  .value-card::after{
+    content:"";
+    position:absolute;
+    width:120px;height:120px;
+    background:radial-gradient(circle, rgba(242,166,90,0.12), transparent 70%);
+    right:-30px; top:-30px;
+  }
+  .icon{
+    width:52px;height:52px;
+    border-radius:14px;
+    margin-bottom:22px;
+    display:flex;align-items:center;justify-content:center;
+    position:relative;
+    z-index:1;
+  }
+  .icon-1{background:linear-gradient(135deg,var(--indigo),#5C7BC9);}
+  .icon-2{background:linear-gradient(135deg,var(--amber),#F7C48B);}
+  .icon-3{background:linear-gradient(135deg,var(--green),#8FE0B4);}
+  .icon-4{background:linear-gradient(135deg,var(--navy),var(--indigo));}
+  .icon-5{background:linear-gradient(135deg,#8B5CF6,#C4A2F5);}
+  .icon-shape{width:20px;height:20px;}
+  .shape-a{border-radius:50% 50% 50% 0; background:#fff;}
+  .shape-b{clip-path:polygon(50% 0%, 100% 100%, 0% 100%); background:#fff;}
+  .shape-c{border-radius:6px; background:#fff; transform:rotate(45deg);}
+  .shape-d{border-radius:50%; border:3px solid #fff; background:transparent;}
+  .shape-e{clip-path:polygon(0 20%, 100% 0, 100% 80%, 0 100%); background:#fff;}
+  .value-card h3{
+    font-size:17.5px;
+    color:var(--navy);
+    margin-bottom:12px;
+    font-weight:700;
+    position:relative;
+    z-index:1;
+  }
+  .value-card p{font-size:13.8px; color:#4B5568; position:relative; z-index:1;}
+
+  /* ===== SCHEDULE ===== */
+  .schedule{background:var(--paper);}
+  .timeline{
+    margin-top:64px;
+    display:flex;
+    justify-content:space-between;
+    position:relative;
+    gap:12px;
+  }
+  .timeline::before{
+    content:"";
+    position:absolute;
+    top:26px;
+    left:26px;
+    right:26px;
+    height:2px;
+    background:repeating-linear-gradient(90deg, var(--indigo) 0 8px, transparent 8px 16px);
+    z-index:0;
+  }
+  .tl-item{
+    flex:1;
+    position:relative;
+    z-index:1;
+    text-align:left;
+    padding-right:10px;
+  }
+  .tl-dot{
+    width:52px;height:52px;
+    border-radius:50%;
+    background:var(--navy);
+    color:#fff;
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Shippori Mincho B1', serif;
+    font-weight:700;
+    font-size:16px;
+    margin-bottom:20px;
+    border:4px solid var(--bg);
+  }
+  .tl-item:nth-child(2) .tl-dot{background:var(--indigo);}
+  .tl-item:nth-child(3) .tl-dot{background:var(--amber); color:var(--navy);}
+  .tl-item:nth-child(4) .tl-dot{background:var(--green); color:var(--navy);}
+  .tl-item h4{font-size:15px; color:var(--navy); margin-bottom:8px; font-weight:700;}
+  .tl-item p{font-size:13px; color:#5A6478;}
+  .tl-tag{
+    display:inline-block;
+    font-size:11px;
+    color:var(--indigo);
+    letter-spacing:0.06em;
+    margin-bottom:6px;
+    font-weight:700;
+  }
+
+  /* ===== CLOSING ===== */
+  .closing{
+    background:linear-gradient(150deg, #16213E, #2A3E70 60%, #3D5A99);
+    color:#fff;
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+    padding:110px 24px;
+  }
+  .closing::before{
+    content:"";
+    position:absolute;
+    width:520px;height:520px;
+    border-radius:50%;
+    background:radial-gradient(circle, rgba(242,166,90,0.22), transparent 70%);
+    top:-160px; right:-160px;
+  }
+  .closing::after{
+    content:"";
+    position:absolute;
+    width:400px;height:400px;
+    border-radius:50%;
+    background:radial-gradient(circle, rgba(95,191,139,0.16), transparent 70%);
+    bottom:-140px; left:-100px;
+  }
+  .closing-inner{position:relative; z-index:1;}
+  .closing h2{
+    font-size:clamp(24px,3.6vw,38px);
+    font-weight:700;
+    margin-bottom:22px;
+    line-height:1.6;
+  }
+  .closing p{
+    color:#C9D2E8;
+    max-width:560px;
+    margin:0 auto 40px;
+    font-size:15px;
+  }
+  .cta-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    background:linear-gradient(90deg, var(--amber), #F7C48B);
+    color:var(--navy);
+    font-weight:700;
+    padding:18px 44px;
+    border-radius:999px;
+    font-size:15.5px;
+    letter-spacing:0.03em;
+    box-shadow:0 16px 34px -14px rgba(242,166,90,0.6);
+    transition:transform .2s ease;
+  }
+  .cta-btn:hover{transform:translateY(-3px);}
+  .closing .footer-note{
+    margin-top:48px;
+    font-size:12px;
+    color:#8494B8;
+    letter-spacing:0.05em;
+  }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width:900px){
+    .understand-grid{grid-template-columns:1fr; gap:36px;}
+    .value-grid{grid-template-columns:repeat(2,1fr);}
+    .timeline{flex-direction:column; gap:32px;}
+    .timeline::before{display:none;}
+  }
+  @media (max-width:560px){
+    .hero{padding:100px 20px 80px;}
+    section{padding:72px 0;}
+    .value-grid{grid-template-columns:1fr;}
+    .quote-block{padding:32px 24px;}
+  }
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <span class="badge">KAIROS PROPOSAL / TORASO合同会社様</span>
+    <h1>「伝わる」は、才能ではなく<span class="accent">設計</span>にできる。<br>
+    その仕組みを、共に届けたい。</h1>
+    <p class="lead">
+      コピーライティング×生成AIでLPを作れるようになる講座——その世界観を、
+      私たちKairosの制作力とネットワークで一緒に広げていくご提案です。
+    </p>
+    <div class="from">
+      <div class="kairos-mark">K</div>
+      <div class="from-text">
+        <strong>Kairos（カイロス）Web制作・システム開発チーム</strong>
+        AI活用型のLP設計・実装を専門とするパートナー
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="understand">
+  <div class="wrap">
+    <span class="section-tag">01 / UNDERSTANDING</span>
+    <h2 class="section-title">今回のご相談を、私たちはこう理解しています。</h2>
+    <p class="section-sub">
+      「良い商品を持っているのに、価値が伝わらず埋もれてしまう人」を、
+      言葉とAIの力で救いたい——その想いを、より多くの受講者・より多くの
+      共催者と分かち合うためのパートナー探しだと受け止めています。
+    </p>
+
+    <div class="understand-grid">
+      <div class="quote-block">
+        <p>
+          メルマガ・LINE・SNS・会員組織・オンラインコミュニティ——
+          すでに「届ける場」は複数お持ちです。
+          必要なのは、その場を最大限活かせる<strong>共催の型</strong>と、
+          セミナー自体の完成度を支える<strong>実装・運用の伴走者</strong>ではないでしょうか。
+        </p>
+        <div class="who">— Kairosが読み取った本質的な課題</div>
+      </div>
+
+      <div class="point-list">
+        <div class="point-item">
+          <span class="point-num">01</span>
+          <p><strong>講座の「型」を実演できるパートナーが必要</strong>
+          AI×LPという新しい学びは、口頭説明より“実際に作ってみせる”ことで納得感が生まれます。</p>
+        </div>
+        <div class="point-item">
+          <span class="point-num">02</span>
+          <p><strong>複数チャネルに耐えるコンテンツ設計</strong>
+          メルマガ、LINE、SNS、会員組織——媒体ごとに響くセミナー構成・訴求の作り分けが求められます。</p>
+        </div>
+        <div class="point-item">
+          <span class="point-num">03</span>
+          <p><strong>長期での共催を見据えた信頼関係</strong>
+          単発でなく「長期」パートナーとある通り、継続的に価値を出し続ける体制が前提になっています。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="value">
+  <div class="wrap">
+    <span class="section-tag">02 / WHAT KAIROS CAN OFFER</span>
+    <h2 class="section-title">Kairosが講座の「実装パート」を担います。</h2>
+    <p class="section-sub">
+      TORASO合同会社様の教育設計・コミュニティ運営の強みに、私たちの制作・技術力を掛け合わせることで、
+      「学んで終わらない」講座を実現します。
+    </p>
+
+    <div class="value-grid">
+      <div class="value-card">
+        <div class="icon icon-1"><div class="icon-shape shape-a"></div></div>
+        <h3>公開制作・ライブデモ登壇</h3>
+        <p>セミナー内でAI×LPの制作工程を実際に画面共有しながら実演。受講者が「自分にもできる」と感じる体験を設計します。</p>
+      </div>
+      <div class="value-card">
+        <div class="icon icon-2"><div class="icon-shape shape-b"></div></div>
+        <h3>AI活用プロンプト・型の提供</h3>
+        <p>コピーライティング×生成AIで再現性高くLPを組み立てるための、実務で磨いたプロンプト設計・テンプレートを共有します。</p>
+      </div>
+      <div class="value-card">
+        <div class="icon icon-3"><div class="icon-shape shape-c"></div></div>
+        <h3>媒体別・告知コンテンツ制作</h3>
+        <p>メルマガ／LINE／SNS／会員組織それぞれに最適化した告知LP・訴求文をKairosが制作し、集客導線を強化します。</p>
+      </div>
+      <div class="value-card">
+        <div class="icon icon-4"><div class="icon-shape shape-d"></div></div>
+        <h3>受講後の実装サポート体制</h3>
+        <p>講座で学んだ内容を「実際に自分のLPに落とし込む」ところまで、簡易ツール・チェックリストの形で後押しします。</p>
+      </div>
+      <div class="value-card">
+        <div class="icon icon-5"><div class="icon-shape shape-e"></div></div>
+        <h3>長期共催のための体制構築</h3>
+        <p>単発イベントで終わらせず、開催ごとの改善・拡張を前提にした運営フロー・役割分担を一緒に設計します。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="schedule">
+  <div class="wrap">
+    <span class="section-tag">03 / HOW WE PROCEED</span>
+    <h2 class="section-title">まずは小さく検証し、型を作ってから広げます。</h2>
+    <p class="section-sub">
+      いきなり大規模共催を目指すのではなく、1本のセミナーを丁寧に作り込み、
+      その手応えをもとに継続・拡張していく進め方をご提案します。
+    </p>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot">01</div>
+        <span class="tl-tag">Week 1-2</span>
+        <h4>キックオフ＆すり合わせ</h4>
+        <p>講座の狙い、受講者像、既存チャネルの特性をヒアリングし、共催の役割分担を明確化します。</p>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot">02</div>
+        <span class="tl-tag">Week 3-4</span>
+        <h4>セミナー・告知設計</h4>
+        <p>登壇構成、デモ内容、媒体別の告知LP・文面をKairosが制作。TORASO様と内容をすり合わせます。</p>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot">03</div>
+        <span class="tl-tag">Week 5-6</span>
+        <h4>初回共催セミナー実施</h4>
+        <p>実際にセミナーを開催。参加率・反応・申込導線のデータを取得し、良かった点／改善点を洗い出します。</p>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot">04</div>
+        <span class="tl-tag">以降・継続</span>
+        <h4>検証と拡大</h4>
+        <p>結果をもとに内容・媒体を拡張し、長期共催としての実施頻度・体制を一緒に育てていきます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap closing-inner">
+    <h2>まずは30分、<br class="only-mobile">構想をすり合わせませんか。</h2>
+    <p>
+      講座の世界観、対象としたい受講者、すでにお持ちのチャネルの特性——
+      詳しくお伺いした上で、具体的な共催プランをご提案いたします。
+    </p>
+    <a href="#" class="cta-btn">Kairosに相談する →</a>
+    <div class="footer-note">Kairos / Web制作・システム開発チーム — TORASO合同会社様 ご提案資料</div>
+  </div>
+</section>
+
+</body>
+</html>
